@@ -5,5 +5,4 @@
 👾 Hands-on with digital, AI, and all kinds of creative tech <BR>
 🌈 Team builder, mentor, still all-in on DE&I <BR>
 🤑 Kickstarter Superbacker + 2-time creator <BR>
-✡️ Family guy, Peloton enthusiast <BR>
 🥰 Friends call me Gaf (you can too) <BR>
