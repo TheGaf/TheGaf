@@ -34,7 +34,7 @@ Creative technology consulting: human-centered AI adoption, enterprise moderniza
 
 ## Areas of Interest
 
-Artificial intelligence · Responsible AI · AI ethics · Human-centered technology · Creative technology · Digital sovereignty · Persistent AI memory · Local language models · Open-source software · Self-hosting · Creative coding · Enterprise AI transformation · Healthcare innovation · Content automation · Metadata · Knowledge management · Experience design · Accessibility · Mentorship · Digital privacy
+Artificial intelligence · Responsible AI · AI ethics · Human-centered technology · Creative technology · Digital sovereignty · Persistent AI memory · Local language models · AI-assisted development · Vibe coding · Open-source software · Self-hosting · Creative coding · Enterprise AI transformation · Healthcare innovation · Content automation · Metadata · Knowledge management · Experience design · Accessibility · Mentorship · Digital privacy
 
 ## A Little About Me
 
@@ -43,6 +43,8 @@ I've been building things with computers since learning BASIC on a TRS-80. Decad
 My professional work spans executive creative leadership, experience design, healthcare marketing, digital transformation, enterprise innovation and responsible AI adoption.
 
 I'm also a believer in mentorship, diversity of thought, inclusion and the responsibility we have to make technology work for more people.
+
+Today, I build through a combination of hands-on coding, AI-assisted development and vibe coding. I use AI as a creative and technical collaborator, with human judgment, testing and iteration guiding the work.
 
 GitHub is my little public shelf of experiments. Not everything I build belongs in the cloud, and not everything I build belongs on GitHub.
 
