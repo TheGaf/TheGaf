@@ -21,19 +21,16 @@ But I'm equally interested in what technology can do for people outside the ente
 ## Things I'm Building
 
 **[GafBrain](https://gafbrain.gaf.nyc/)**  
-Persistent AI memory and personal intelligence. An independent approach to organizing, preserving and retrieving human knowledge across AI platforms.
+Persistent AI memory and personal intelligence. An independent approach to organizing, preserving and retrieving human knowledge across AI platforms. [Source code and documentation](https://github.com/TheGaf/GafBrain).
 
 **GafCloud**  
 An ongoing personal experiment in self-hosting, digital sovereignty, privacy, security and technological independence.
 
-**[Spixelfy](https://spixelfy.com/)**  
-An exploration of music, digital art, creative coding and shared digital experiences.
-
 **GafHash**  
 Independent computational research exploring SHA-256, GPU acceleration and Bitcoin proof-of-work. Experimental research grounded in mathematical validation, not unproven claims.
 
-**[Possibility Sciences](https://thegaf.nyc/)**  
-Exploring the intersection of creativity, emerging technology, human potential and organizational transformation.
+**[The Gaf — Science & Sorcery](https://thegaf.nyc/)**  
+Creative technology consulting: human-centered AI adoption, enterprise modernization, content systems and creative technology prototyping.
 
 ## Areas of Interest
 
@@ -53,8 +50,10 @@ GitHub is my little public shelf of experiments. Not everything I build belongs 
 
 - [BryanGaffin.com — Biography and professional history](https://bryangaffin.com/)
 - [Gaf.nyc — My digital playground](https://gaf.nyc/)
-- [THEGAF — Professional consulting and innovation](https://thegaf.nyc/)
+- [The Gaf — Science & Sorcery](https://thegaf.nyc/)
 - [GafBrain — Personal intelligence](https://gafbrain.gaf.nyc/)
+
+- [LinkedIn — Bryan Gaffin](https://www.linkedin.com/in/thegaf/)
 
 ---
 
